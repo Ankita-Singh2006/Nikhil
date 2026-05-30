@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import axios from "axios";
 import { motion } from "framer-motion";
-import "../styles/weather.css";
+import "../styles/Weather.css";
 import {
   Search,
   MapPin,
@@ -18,7 +18,7 @@ import AQICard from "./AQICard";
 import ForecastCard from "./ForecastCard";
 import HourlyCard from "./HourlyCard";
 
-import "../styles/Weather.css";
+
 
 const API_KEY = import.meta.env.VITE_WEATHER_API_KEY;
 
